@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArchiveInformation>
+  <WorkspaceName>Acme Corp Review</WorkspaceName>
+  <WorkspaceArtifactId>1017893</WorkspaceArtifactId>
+  <ArchiveDate>2025-03-15T14:30:00Z</ArchiveDate>
+  <ArmVersion>12.3.45.6</ArmVersion>
+  <DatabaseInfo>
+    <ServerName>SQL-PROD-01</ServerName>
+    <DatabaseName>EDDS1017893</DatabaseName>
+  </DatabaseInfo>
+  <FileRepository>
+    <Path>\\fileserver\ARM\Acme_Corp_Review</Path>
+    <SizeBytes>53687091200</SizeBytes>
+  </FileRepository>
+  <Options MigrateImages="true" MigrateNatives="true" MigrateProductions="false" />
+</ArchiveInformation>
